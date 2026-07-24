@@ -5,3 +5,4 @@ C++
 HTML
 CSS
 Java Script
+Numpy
