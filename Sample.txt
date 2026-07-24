@@ -2,3 +2,6 @@ Java
 Python
 C
 C++
+HTML
+CSS
+Java Script
